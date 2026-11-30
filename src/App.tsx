@@ -671,7 +671,7 @@ function App() {
           <div className="container mentor-grid">
             <div className="mentor-visual reveal">
               <div className="mentor-image">
-                <img src="/images/celeste-mentor.png" alt="Celeste Lacerda com croissant do Tazzina" />
+                <img src="/images/celeste-mentor.png" alt="Celeste Lacerda com croissant da Tazzina" />
               </div>
             </div>
             <div className="mentor-content reveal">
@@ -680,7 +680,7 @@ function App() {
               <div className="mentor-name">
                 <div>
                   <strong>Celeste Lacerda</strong>
-                  <span>Fundadora do Tazzina e da Agência Brio 360</span>
+                  <span>Fundadora da Tazzina e da Agência Brio 360</span>
                 </div>
                 <a
                   href={siteConfig.linkedinUrl}
@@ -707,7 +707,7 @@ function App() {
           </div>
         </section>
 
-        <section className="pricing-section section-pad" id="inscricao">
+        <section className="pricing-section section-pad" id="planos">
           <div className="container">
             <div className="pricing-shell reveal">
               <div className="pricing-copy">

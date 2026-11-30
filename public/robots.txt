@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://mentoria-bio.vercel.app/sitemap.xml
+Sitemap: https://bio-vendas.vercel.app/sitemap.xml

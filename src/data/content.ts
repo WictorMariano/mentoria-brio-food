@@ -1,5 +1,5 @@
 export const siteConfig = {
-  siteUrl: 'https://mentoria-bio.vercel.app',
+  siteUrl: 'https://bio-vendas.vercel.app',
   siteName: 'Mentoria BrioFood',
   title: 'Mentoria BrioFood | Marcas locais que despertam desejo',
   description:
