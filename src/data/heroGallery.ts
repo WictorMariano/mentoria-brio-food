@@ -7,27 +7,27 @@ export type HeroGalleryItem = {
 export const heroGalleryColumnA: HeroGalleryItem[] = [
   {
     src: '/images/hero-gallery/celeste-fundadora.jpg',
-    alt: 'Celeste Lacerda, fundadora do Tazza',
+    alt: 'Celeste Lacerda, fundadora do Tazzina',
     tall: true,
   },
   {
     src: '/images/hero-gallery/tazza.jpg',
-    alt: 'Tazza',
+    alt: 'Tazzina',
     tall: false,
   },
   {
     src: '/images/hero-gallery/celeste-nova-unidade-2.png',
-    alt: 'Celeste na nova unidade do Tazza',
+    alt: 'Celeste na nova unidade do Tazzina',
     tall: true,
   },
   {
     src: '/images/hero-gallery/produto-vencedor.jpg',
-    alt: 'Produto vencedor do Tazza',
+    alt: 'Produto vencedor do Tazzina',
     tall: false,
   },
   {
     src: '/images/hero-gallery/tazza-unidade.jpg',
-    alt: 'Primeira unidade do Tazza',
+    alt: 'Primeira unidade do Tazzina',
     tall: true,
   },
 ]
@@ -35,7 +35,7 @@ export const heroGalleryColumnA: HeroGalleryItem[] = [
 export const heroGalleryColumnB: HeroGalleryItem[] = [
   {
     src: '/images/hero-gallery/celeste-croissant.png',
-    alt: 'Celeste com croissant do Tazza',
+    alt: 'Celeste com croissant do Tazzina',
     tall: true,
   },
   {
@@ -45,12 +45,12 @@ export const heroGalleryColumnB: HeroGalleryItem[] = [
   },
   {
     src: '/images/hero-gallery/celeste-tazza-nova-unidade.png',
-    alt: 'Celeste no Tazza da nova unidade',
+    alt: 'Celeste na Tazzina da nova unidade',
     tall: true,
   },
   {
     src: '/images/hero-gallery/tazza-marca.jpg',
-    alt: 'Tazza como marca forte',
+    alt: 'Tazzina como marca forte',
     tall: true,
   },
   {

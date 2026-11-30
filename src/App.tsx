@@ -1,12 +1,12 @@
-import { useEffect, type ComponentType, type ReactNode } from 'react'
+﻿import { useEffect, type ComponentType, type ReactNode } from 'react'
 import {
   ArrowDown, ArrowRight, BarChart3, Bike, Bot, BriefcaseBusiness, Calculator, Camera,
-  Check, CheckCircle2, ChevronDown, CircleX, Compass, Heart, Leaf, Lightbulb, Link2, MapPin,
+  Check, CheckCircle2, CircleX, Compass, Heart, Leaf, Lightbulb, Link2, MapPin,
   MessageCircle, PackageCheck, QrCode, ReceiptText, Repeat2, Search, Share2, ShoppingBag, Smartphone,
   Sparkles, Star, Store, Target, TrendingUp, Users, Video, WalletCards, X, type LucideProps,
 } from 'lucide-react'
 import {
-  benefits, calls, deliverables, faqs, idealBusinesses, menuDeliverySteps, siteConfig, type IconName,
+  benefits, calls, deliverables, idealBusinesses, menuDeliverySteps, siteConfig, type IconName,
 } from './data/content'
 import { HeroPhotoMarquee } from './components/HeroPhotoMarquee'
 import { DeliverableImageCarousel } from './components/DeliverableImageCarousel'
@@ -216,7 +216,7 @@ function App() {
                 <p className="problem-card__lead">
                   Eu passei anos estudando e aplicando marketing na vida real.
                   observando o que funciona nas grandes operações e validando cada
-                  decisão no meu próprio negócio, o Tazza. Foi assim que desenvolvi
+                  decisão no meu próprio negócio, a Tazzina. Foi assim que desenvolvi
                   uma estratégia feita para negócios locais de alimentação.
                 </p>
                 <p className="problem-card__promise">
@@ -671,7 +671,7 @@ function App() {
           <div className="container mentor-grid">
             <div className="mentor-visual reveal">
               <div className="mentor-image">
-                <img src="/images/celeste-mentor.png" alt="Celeste Lacerda com croissant do Tazza" />
+                <img src="/images/celeste-mentor.png" alt="Celeste Lacerda com croissant do Tazzina" />
               </div>
             </div>
             <div className="mentor-content reveal">
@@ -680,7 +680,7 @@ function App() {
               <div className="mentor-name">
                 <div>
                   <strong>Celeste Lacerda</strong>
-                  <span>Fundadora do Tazza e da Agência Brio 360</span>
+                  <span>Fundadora do Tazzina e da Agência Brio 360</span>
                 </div>
                 <a
                   href={siteConfig.linkedinUrl}
@@ -819,41 +819,32 @@ function App() {
           </div>
         </section>
 
-        <section className="faq-section section-pad" id="faq">
-          <div className="container faq-grid">
-            <div className="faq-intro reveal">
-              <span className="eyebrow">Dúvidas frequentes</span>
-              <h2>Ainda tem alguma dúvida antes de garantir sua vaga?</h2>
-              <p>Respostas diretas para você decidir com clareza.</p>
-              <div className="faq-contact">
-                <MessageCircle size={20} />
-                <div>
-                  <strong>Prefere falar com a equipe?</strong>
-                  <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a>
-                </div>
-              </div>
-            </div>
-            <div className="faq-list">
-              {faqs.map((faq, index) => (
-                <details className="faq-item reveal" key={faq.question} open={index === 0}>
-                  <summary>
-                    <span>{faq.question}</span>
-                    <span className="faq-toggle"><ChevronDown size={18} /></span>
-                  </summary>
-                  <p>{faq.answer}</p>
-                </details>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="final-cta">
-          <div className="container final-cta-inner reveal">
-            <div>
-              <span className="eyebrow eyebrow--light">Último passo</span>
+        <section className="final-cta final-cta--expanded" id="inscricao">
+          <div className="container final-cta-panel reveal">
+            <div className="final-cta-panel__copy">
+              <span className="eyebrow eyebrow--light">Próximo passo</span>
               <h2>Seu negócio pode continuar improvisando… ou pode virar uma marca desejada.</h2>
+              <p>
+                Mentoria prática, ferramentas digitais e suporte da equipe para você
+                sair do improviso e construir presença, desejo e venda no mercado local.
+              </p>
+              <ul className="final-cta-panel__list">
+                {[
+                  '6 calls ao vivo com direcionamento prático',
+                  'Ferramentas digitais inclusas na oferta',
+                  'Suporte da equipe durante a jornada',
+                ].map((item) => (
+                  <li key={item}><Check size={16} strokeWidth={3} />{item}</li>
+                ))}
+              </ul>
             </div>
-            <CtaLink variant="light">Quero fazer parte da BrioFood</CtaLink>
+            <div className="final-cta-panel__action">
+              <CtaLink variant="light">Quero fazer parte da BrioFood</CtaLink>
+              <small>O link de inscrição será liberado em breve.</small>
+              <a className="final-cta-panel__mail" href={`mailto:${siteConfig.supportEmail}`}>
+                Falar com a equipe: {siteConfig.supportEmail}
+              </a>
+            </div>
           </div>
         </section>
       </main>

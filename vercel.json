@@ -1,7 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/((?!robots\\.txt|sitemap\\.xml|site\\.webmanifest|favicon\\.svg|favicon-.*\\.png|apple-touch-icon\\.png|.*\\..*).*)",
+      "source": "/((?!robots\\.txt|sitemap\\.xml|site\\.webmanifest|favicon\\.ico|favicon\\.svg|favicon-.*\\.png|apple-touch-icon\\.png|.*\\..*).*)",
       "destination": "/index.html"
     }
   ],
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "source": "/(favicon.svg|favicon-16x16.png|favicon-32x32.png|apple-touch-icon.png|site.webmanifest)",
+      "source": "/(favicon.ico|favicon.svg|favicon-16x16.png|favicon-32x32.png|apple-touch-icon.png|site.webmanifest)",
       "headers": [
         {
           "key": "Cache-Control",

@@ -1,9 +1,9 @@
 export const siteConfig = {
-  siteUrl: 'https://mentoria-brio-food.vercel.app',
+  siteUrl: 'https://mentoria-bio.vercel.app',
   siteName: 'Mentoria BrioFood',
   title: 'Mentoria BrioFood | Marcas locais que despertam desejo',
   description:
-    'Transforme seu negócio de alimentação em uma marca local desejada, reconhecida e preparada para vender mais com a Mentoria BrioFood.',
+    'Mentoria prática para donos de restaurantes, cafeterias e negócios locais de alimentação venderem mais com conteúdo, marca, presença digital e ferramentas.',
   ogImage: '/images/gastronomia-briofood.png',
   checkoutUrl: '#inscricao',
   linkedinUrl: 'https://www.linkedin.com/in/celeste-lacerda-b640a719a/',
@@ -317,67 +317,4 @@ export const idealBusinesses = [
   'Food trucks',
   'Deliverys',
   'Marcas artesanais',
-]
-
-export const faqs = [
-  {
-    question: 'A mentoria é ao vivo?',
-    answer:
-      'Sim. São 6 calls coletivas ao vivo, com direcionamento prático, espaço para dúvidas e tarefas para aplicar no seu negócio entre os encontros.',
-  },
-  {
-    question: 'As calls ficam gravadas?',
-    answer:
-      'Sim. A proposta é disponibilizar as gravações por tempo limitado para quem não conseguir participar ao vivo acompanhar e aplicar.',
-  },
-  {
-    question: 'Para quem é a BrioFood?',
-    answer:
-      'Para donos de cafeterias, restaurantes, hamburguerias, docerias, confeitarias, lanchonetes, food trucks, deliverys e marcas locais de alimentação que querem vender mais e se destacar.',
-  },
-  {
-    question: 'Preciso já ter um negócio funcionando?',
-    answer:
-      'O ideal é já ter o negócio em operação ou estar prestes a lançar. A mentoria fica muito mais forte quando você consegue aplicar as tarefas no mundo real.',
-  },
-  {
-    question: 'Serve para quem vende só por delivery?',
-    answer:
-      'Sim. Delivery também precisa de marca, conteúdo, presença digital e canal próprio. A BrioFood ajuda exatamente nisso.',
-  },
-  {
-    question: 'Vou receber suporte?',
-    answer:
-      'Sim. Além das calls, você conta com suporte da equipe e acesso anual ao grupo de acompanhamento no WhatsApp para tirar dúvidas e avançar nas tarefas.',
-  },
-  {
-    question: 'Quanto tempo dura o acesso ao grupo?',
-    answer:
-      'O acesso ao grupo de acompanhamento é anual: você permanece no grupo por 1 ano a partir da entrada na turma.',
-  },
-  {
-    question: 'O cardápio digital e a Base Épica estão inclusos?',
-    answer:
-      'Sim. A oferta inclui o site cardápio digital delivery e acesso à Base Épica, a ferramenta de geração de mídia para carrosséis, artes, aprimoramento de imagem e vídeos.',
-  },
-  {
-    question: 'A mentoria ensina tráfego pago?',
-    answer:
-      'O foco principal não é anúncio pago. O coração da BrioFood é produto, conteúdo orgânico, Story Copy, comunidade, influência local, Google e canais próprios.',
-  },
-  {
-    question: 'Quanto tempo dura a mentoria?',
-    answer:
-      'A estrutura principal tem 6 calls coletivas, com tarefas entre os encontros. O calendário completo da turma será confirmado na abertura das inscrições.',
-  },
-  {
-    question: 'Qual é o investimento?',
-    answer:
-      'A mentoria custa 4x de R$ 255 ou R$ 998 à vista. O valor inclui a jornada completa e o acesso anual ao grupo de acompanhamento.',
-  },
-  {
-    question: 'Por que entrar agora?',
-    answer:
-      'Porque cada semana sem método é mais uma semana improvisando. A próxima turma é limitada para manter qualidade de acompanhamento, e quem entra recebe mentoria + ferramentas + suporte no mesmo pacote.',
-  },
 ]
