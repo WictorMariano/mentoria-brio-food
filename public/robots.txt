@@ -1,4 +1,4 @@
 ﻿User-agent: *
 Allow: /
 
-Sitemap: https://bio-vendas.vercel.app/sitemap.xml
+Sitemap: https://briovendas.vercel.app/sitemap.xml
