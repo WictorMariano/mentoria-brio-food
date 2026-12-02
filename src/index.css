@@ -13,6 +13,7 @@
   --line: rgba(34, 52, 40, 0.14);
   --sans: "Manrope", "Segoe UI", sans-serif;
   --serif: "DM Serif Display", Georgia, serif;
+  --display: "Fraunces", "DM Serif Display", Georgia, serif;
 
   color: var(--ink);
   background: var(--paper);

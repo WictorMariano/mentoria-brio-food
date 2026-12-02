@@ -57,7 +57,7 @@ function FeatureDemo({ item }: { item: DeliverableFeatureItem }) {
         <div className="epica-demo__panel epica-demo__panel--preview">
           <div className="epica-demo__preview-top">
             <span className="epica-demo__label">Template selecionado</span>
-            <span className="epica-demo__chip">Pronto para gerar</span>
+            <span className="epica-demo__chip">Você aprende a criar</span>
           </div>
           <figure className="epica-template-preview">
             <img
@@ -67,7 +67,7 @@ function FeatureDemo({ item }: { item: DeliverableFeatureItem }) {
             />
           </figure>
           <p className="epica-demo__caption">
-            A Base Épica adapta o layout ao seu negócio e monta o carrossel automático.
+            Nas aulas, você aprende a adaptar o layout ao seu negócio e montar carrosséis prontos para publicar.
           </p>
         </div>
       </div>
@@ -109,15 +109,15 @@ function FeatureDemo({ item }: { item: DeliverableFeatureItem }) {
     return (
       <div className="epica-demo epica-demo--videos">
         <div className="epica-video-split__copy">
-          <strong>Reels, Stories e anúncios prontos</strong>
+          <strong>Criar, editar e legendar</strong>
           <p>
-            A Base Épica monta vídeos curtos com cara da sua marca: roteiro,
-            cena e CTA para publicar sem travar.
+            Você aprende a criar vídeos curtos com cara da sua marca, editar
+            de forma automática e legendar para publicar sem travar.
           </p>
           <div className="epica-video-chips">
-            <span>Stories</span>
-            <span>Reels</span>
-            <span>Anúncio curto</span>
+            <span>Criação</span>
+            <span>Edição</span>
+            <span>Legendagem</span>
           </div>
         </div>
         <aside className="epica-video-player" aria-hidden="true">

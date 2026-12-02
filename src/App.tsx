@@ -1,16 +1,15 @@
-﻿import { useEffect, type ComponentType, type ReactNode } from 'react'
+import { useEffect, type ComponentType, type ReactNode } from 'react'
 import {
-  ArrowDown, ArrowRight, BarChart3, Bike, Bot, BriefcaseBusiness, Calculator, Camera,
-  Check, CheckCircle2, CircleX, Compass, Heart, Leaf, Lightbulb, Link2, MapPin,
-  MessageCircle, PackageCheck, QrCode, ReceiptText, Repeat2, Search, Share2, ShoppingBag, Smartphone,
-  Sparkles, Star, Store, Target, TrendingUp, Users, Video, WalletCards, X, type LucideProps,
+  ArrowRight, BarChart3, Bike, Bot, BriefcaseBusiness, Calculator, Camera, Clapperboard,
+  Check, CheckCircle2, CircleX, Compass, Heart, ImagePlus, Leaf, Lightbulb, Link2, MapPin,
+  MessageCircle, QrCode, Repeat2, Search, Share2, ShoppingBag, Smartphone,
+  Sparkles, Star, Store, Target, TrendingUp, Users, Video, Wrench, X, type LucideProps,
 } from 'lucide-react'
 import {
   benefits, calls, deliverables, idealBusinesses, menuDeliverySteps, siteConfig, type IconName,
 } from './data/content'
 import { HeroPhotoMarquee } from './components/HeroPhotoMarquee'
 import { DeliverableImageCarousel } from './components/DeliverableImageCarousel'
-import { GallerySection } from './components/GallerySection'
 import { BaseEpicaFeatures } from './components/BaseEpicaFeatures'
 import './App.css'
 
@@ -102,23 +101,24 @@ function App() {
               </a>
               <p className="hero-kicker">Mentoria Para Negócios Locais Alimentícios</p>
               <h1>
-                Transforme seu negócio de comida em uma marca local que vende mais e lucra melhor.
+                Transforme seu <em>negócio alimentício</em> em uma{' '}
+                <em>marca local forte</em> e <strong>lucre mais</strong>.
               </h1>
               <p className="hero-lead">
-                Pare de depender só do boca a boca, do iFood e de posts aleatórios.
-                Na Mentoria BrioFood você recebe método, conteúdo, gestão e ferramentas
-                para atrair clientes, gerar desejo e colocar mais dinheiro no caixa.
+                Método e execução para atrair clientes, construir marca e vender mais.
               </p>
               <div className="hero-actions">
                 <CtaLink>Quero garantir minha vaga</CtaLink>
-                <a className="text-link" href="#mentoria">
-                  Ver tudo o que está incluso <ArrowDown size={17} aria-hidden="true" />
+                <a className="button button--secondary" href="#mentoria">
+                  <span>Saiba mais</span>
+                  <ArrowRight size={18} aria-hidden="true" />
                 </a>
               </div>
               <div className="hero-badges">
                 <span className="pill pill--green"><span className="pulse" />Vagas limitadas</span>
                 <span className="pill">6 calls ao vivo</span>
-                <span className="pill">Ferramentas inclusas</span>
+                <span className="pill">Ferramenta de delivery inclusa</span>
+                <span className="pill">Guia de IA incluso</span>
                 <span className="pill">Suporte da equipe</span>
               </div>
 
@@ -144,7 +144,7 @@ function App() {
         <section className="problem-section" id="reconhecimento">
           <div className="problem-backdrop" aria-hidden="true">
             <img src="/images/problem-backdrop.png" alt="" />
-          </div>
+        </div>
           <div className="container problem-wrap">
             <div className="problem-header reveal">
               <span className="problem-kicker">Se Você Se Reconhece Nisso</span>
@@ -156,8 +156,8 @@ function App() {
                 A Mentoria BrioFood foi criada para donos de negócios locais de alimentação
                 que querem sair do achismo e construir uma marca desejada, com método,
                 conteúdo, gestão e execução.
-              </p>
-            </div>
+          </p>
+        </div>
 
             <div className="problem-cards reveal">
               <article className="problem-card problem-card--pain">
@@ -249,50 +249,114 @@ function App() {
         <section className="method-section section-pad" id="metodo">
           <div className="container method-shell reveal">
             <div className="method-copy">
+              <div className="method-live-badge" aria-hidden="true">
+                <span className="method-live-badge__pulse" />
+                <span className="method-live-badge__dot" />
+                Ao vivo · aprendizado em grupo
+              </div>
               <span className="eyebrow">Meu método à sua disposição</span>
-              <h2>O simples bem feito ainda funciona. E eu vou te mostrar como.</h2>
+              <h2>
+                O <em>simples bem feito</em> ainda funciona.
+                Eu te mostro <strong>ao vivo</strong> como aplicar.
+              </h2>
               <p className="method-lead">
-                Não é sobre complicar. É sobre fazer as pequenas coisas certas:
-                aquelas que, juntas, geram grandes resultados no seu negócio local.
+                Seis reuniões ao vivo e acompanhamento em grupo para executar o método
+                no seu negócio sem complicar, com direção clara.
               </p>
-              <p>
-                Vamos fazer isso juntos, em um grupo fechado e seleto no WhatsApp,
-                com reuniões quinzenais analisando o seu negócio ponto a ponto e
-                implementando o método que eu adaptei de grandes empresas para a
-                minha própria operação.
-              </p>
-              <p>
-                Além disso, você recebe uma infraestrutura digital para levar o
-                negócio a outro patamar e se destacar dos demais.
-              </p>
-              <p className="method-highlight">
-                Vamos achar o que torna o seu negócio único e mostrar que
-                <strong> não existe concorrência</strong> quando você se posiciona
-                da maneira certa.
-              </p>
-              <CtaLink>Quero me inscrever na mentoria</CtaLink>
+
+              <div className="method-visual-pair" aria-hidden="true">
+                <div className="method-live-stage">
+                  <div className="method-live-stage__rings">
+                    <span />
+                    <span />
+                    <span />
+                  </div>
+                  <div className="method-live-stage__card">
+                    <div className="method-live-stage__top">
+                      <span className="method-live-stage__live">
+                        <i />
+                        LIVE
+                      </span>
+                      <span>Mentoria BrioFood</span>
+                    </div>
+                    <div className="method-live-stage__body">
+                      <Video size={28} />
+                      <strong>6 reuniões ao vivo</strong>
+                      <small>Análise do negócio + tarefa prática</small>
+                    </div>
+                    <div className="method-live-stage__people">
+                      <span />
+                      <span />
+                      <span />
+                      <span />
+                      <em>+ turma ao vivo</em>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="method-toolbox">
+                  <div className="method-toolbox__lid">
+                    <Wrench size={16} />
+                    <strong>Caixa de ferramentas</strong>
+                  </div>
+                  <div className="method-toolbox__grid">
+                    <article>
+                      <span className="method-toolbox__icon method-toolbox__icon--delivery"><ShoppingBag size={18} /></span>
+                      <div>
+                        <strong>Delivery</strong>
+                        <small>App e cardápio próprio</small>
+                      </div>
+                    </article>
+                    <article>
+                      <span className="method-toolbox__icon method-toolbox__icon--video"><Clapperboard size={18} /></span>
+                      <div>
+                        <strong>Vídeo</strong>
+                        <small>Edição para redes</small>
+                      </div>
+                    </article>
+                    <article>
+                      <span className="method-toolbox__icon method-toolbox__icon--image"><ImagePlus size={18} /></span>
+                      <div>
+                        <strong>Imagem</strong>
+                        <small>Criação e aprimoramento</small>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+              </div>
             </div>
+
             <div className="method-points">
               {[
                 {
-                  icon: MessageCircle,
-                  title: 'Grupo fechado no WhatsApp',
-                  text: 'Uma comunidade seleta para acompanhar, trocar e avançar com suporte.',
+                  icon: Video,
+                  title: '6 reuniões ao vivo',
+                  text: 'Encontros ao vivo para analisar o seu negócio ponto a ponto e aplicar o método juntos.',
                 },
                 {
-                  icon: Users,
-                  title: 'Reuniões quinzenais',
-                  text: 'Análise do seu negócio ponto a ponto, com direção prática para implementar.',
+                  icon: MessageCircle,
+                  title: 'Grupo fechado no WhatsApp',
+                  text: 'Comunidade seleta para tirar dúvidas, trocar experiências e manter o ritmo entre as reuniões.',
+                },
+                {
+                  icon: Camera,
+                  title: 'Guia de relações públicas',
+                  text: 'Como contratar influenciadores da forma certa: briefing, valores, entrega e resultado para a marca.',
+                },
+                {
+                  icon: Calculator,
+                  title: 'Guia financeiro do negócio',
+                  text: 'Entenda as principais métricas do seu negócio e como planejar melhor a partir disso, com CMV, markup, DRE e ticket médio.',
                 },
                 {
                   icon: Target,
                   title: 'Método validado na prática',
-                  text: 'Estratégias adaptadas de grandes empresas para a realidade da operação local.',
+                  text: 'Estratégias adaptadas de grandes operações para a realidade do negócio alimentício local.',
                 },
                 {
                   icon: Sparkles,
                   title: 'Infraestrutura digital',
-                  text: 'Ferramentas e estrutura para destacar sua marca e acelerar o crescimento.',
+                  text: 'Ferramentas e estrutura para destacar sua marca, vender melhor e crescer com consistência.',
                 },
               ].map((item) => {
                 const Icon = item.icon
@@ -307,15 +371,55 @@ function App() {
                 )
               })}
             </div>
+
+            <div className="method-cta">
+              <p className="method-highlight">
+                Vamos achar o que torna o seu negócio único e mostrar que
+                <strong> não existe concorrência</strong> quando você se posiciona
+                da maneira certa.
+              </p>
+              <CtaLink>Quero me inscrever na mentoria</CtaLink>
+            </div>
           </div>
         </section>
+
+        <section className="benefits-section section-pad" id="beneficios">
+          <div className="container">
+            <SectionHeading
+              eyebrow="Resultados que importam"
+              title="O que muda no seu negócio quando você entra na BrioFood"
+              description="Você para de tentar “fazer de tudo” e passa a executar o que realmente gera desejo, venda e lucro."
+              center
+            />
+            <div className="benefits-grid">
+              {benefits.map((benefit, index) => {
+                const Icon = icons[benefit.icon]
+                const tones = ['mint', 'coral', 'lime', 'sand', 'forest', 'lilac'] as const
+                const tone = tones[index % tones.length]
+                return (
+                  <article
+                    className={`benefit-card benefit-card--${tone} reveal`}
+                    key={benefit.title}
+                    style={{ ['--benefit-delay' as string]: `${index * 70}ms` }}
+                  >
+                    <span className="benefit-card__icon" aria-hidden="true">
+                      <Icon size={22} />
+                    </span>
+                    <h3>{benefit.title}</h3>
+                    <p>{benefit.description}</p>
+                  </article>
+                )
+              })}
+            </div>
+          </div>
+      </section>
 
         <section className="offer-section section-pad" id="mentoria">
           <div className="container">
             <SectionHeading
               eyebrow="O que você vai levar"
               title="Um pacote completo para colocar seu negócio à frente do que há de mais novo."
-              description="Minha equipe tech vai te entregar as ferramentas mais vantajosas para você criar conteúdo, ter o seu próprio site delivery, ser encontrado e recomendado no Google, e muito mais. Confira."
+              description="Além do site e cardápio delivery para vender pelo seu canal e ganhar mais notoriedade, a equipe tech ajuda seu negócio a ser encontrado no Google e a melhorar as redes sociais com um guia prático de IA. Confira."
               center
             />
             <div className="deliverables-stack">
@@ -330,16 +434,9 @@ function App() {
                     <article className="deliverable-card deliverable-card--features reveal" key={item.number}>
                       <div className="deliverable-features-top">
                         <div className="deliverable-copy">
-                          <span className="epica-kicker">Ferramenta inclusa</span>
+                          <span className="epica-kicker">{item.kicker ?? 'Conteúdo exclusivo'}</span>
                           <h3>
-                            {item.logo ? (
-                              <span className="epica-title-brand">
-                                <img src={item.logo} alt={item.logoAlt ?? item.title} />
-                                <span>{item.title}</span>
-                              </span>
-                            ) : (
-                              item.title
-                            )}
+                            {item.title}
                             {item.titleAccent ? (
                               <>
                                 {' '}
@@ -348,18 +445,17 @@ function App() {
                             ) : null}
                           </h3>
                           <p>{item.description}</p>
-                          <div className="epica-pill-row">
-                            {item.items.map((detail) => (
-                              <span key={detail}>{detail}</span>
-                            ))}
-                          </div>
                         </div>
-                        <div className="deliverable-features-visual">
-                          <img
-                            src={item.image}
-                            alt={item.imageAlt}
-                            loading="lazy"
-                          />
+                        <div className="deliverable-features-visual deliverable-media--carousel">
+                          {item.images?.length ? (
+                            <DeliverableImageCarousel images={item.images} />
+                          ) : item.image ? (
+                            <img
+                              src={item.image}
+                              alt={item.imageAlt}
+                              loading="lazy"
+                            />
+                          ) : null}
                         </div>
                       </div>
                       <BaseEpicaFeatures items={item.featureItems!} />
@@ -525,37 +621,11 @@ function App() {
                         {item.items.map((detail) => (
                           <li key={detail}><Check size={14} strokeWidth={3} />{detail}</li>
                         ))}
-                      </ul>
-                    </div>
+          </ul>
+        </div>
                     <div className="deliverable-media">
                       <img src={item.image} alt={item.imageAlt} loading="lazy" />
                     </div>
-                  </article>
-                )
-              })}
-            </div>
-          </div>
-        </section>
-
-        <GallerySection />
-
-        <section className="benefits-section section-pad" id="beneficios">
-          <div className="container">
-            <SectionHeading
-              eyebrow="Resultados que importam"
-              title="O que muda no seu negócio quando você entra na BrioFood"
-              description="Você para de tentar “fazer de tudo” e passa a executar o que realmente gera desejo, venda e lucro."
-              center
-            />
-            <div className="benefits-grid">
-              {benefits.map((benefit, index) => {
-                const Icon = icons[benefit.icon]
-                return (
-                  <article className="benefit-card reveal" key={benefit.title}>
-                    <span className="benefit-index">0{index + 1}</span>
-                    <Icon size={23} />
-                    <h3>{benefit.title}</h3>
-                    <p>{benefit.description}</p>
                   </article>
                 )
               })}
@@ -573,96 +643,115 @@ function App() {
             />
             <div className="audience-grid">
               <article className="audience-card audience-card--yes reveal">
-                <div className="audience-title">
-                  <span><CheckCircle2 /></span>
-                  <div>
-                    <small>É para você se</small>
-                    <h3>Quer vender mais e construir marca</h3>
-                  </div>
+                <div className="audience-card__media">
+                  <img
+                    src="/images/hero-gallery/reconhecimento.jpg"
+                    alt="Negócio local de alimentação com marca forte"
+                    loading="lazy"
+                  />
                 </div>
-                <ul>
-                  {[
-                    'Quer atrair mais clientes todos os dias',
-                    'Quer conteúdo com intenção de venda',
-                    'Quer lançar produtos com estratégia',
-                    'Quer lucrar melhor, não só faturar mais',
-                    'Está disposto a aplicar as tarefas',
-                  ].map((item) => <li key={item}><Check size={16} />{item}</li>)}
-                </ul>
-                <div className="business-tags">
-                  {idealBusinesses.slice(0, 8).map((business) => <span key={business}>{business}</span>)}
+                <div className="audience-card__body">
+                  <div className="audience-title">
+                    <span><CheckCircle2 /></span>
+                    <div>
+                      <small>É para você se</small>
+                      <h3>Quer vender mais e construir marca</h3>
+                    </div>
+                  </div>
+                  <ul>
+                    {[
+                      'Quer atrair mais clientes todos os dias',
+                      'Quer conteúdo com intenção de venda',
+                      'Quer lançar produtos com estratégia',
+                      'Quer lucrar melhor, não só faturar mais',
+                      'Está disposto a aplicar as tarefas',
+                    ].map((item) => <li key={item}><Check size={16} />{item}</li>)}
+                  </ul>
+                  <div className="business-tags">
+                    {idealBusinesses.slice(0, 8).map((business) => <span key={business}>{business}</span>)}
+                  </div>
                 </div>
               </article>
               <article className="audience-card audience-card--no reveal">
-                <div className="audience-title">
-                  <span><CircleX /></span>
-                  <div>
-                    <small>Não é para quem</small>
-                    <h3>Quer resultado sem ação</h3>
-                  </div>
+                <div className="audience-card__media">
+                  <img
+                    src="/images/hero-gallery/produto-vencedor.jpg"
+                    alt="Produto gastronômico em destaque"
+                    loading="lazy"
+                  />
                 </div>
-                <ul>
-                  {[
-                    'Não quer aplicar nada no negócio',
-                    'Acha que postar qualquer coisa já basta',
-                    'Quer só ferramenta, sem estratégia',
-                    'Não pretende participar das calls',
-                  ].map((item) => <li key={item}><X size={15} />{item}</li>)}
-                </ul>
-                <p>A mentoria entrega o caminho. Quem executa transforma direção em resultado.</p>
+                <div className="audience-card__body">
+                  <div className="audience-title">
+                    <span><CircleX /></span>
+                    <div>
+                      <small>Não é para quem</small>
+                      <h3>Quer resultado sem ação</h3>
+                    </div>
+                  </div>
+                  <ul>
+                    {[
+                      'Não quer aplicar nada no negócio',
+                      'Acha que postar qualquer coisa já basta',
+                      'Quer só ferramenta, sem estratégia',
+                      'Não pretende participar das calls',
+                    ].map((item) => <li key={item}><X size={15} />{item}</li>)}
+                  </ul>
+                  <p>A mentoria entrega o caminho. Quem executa transforma direção em resultado.</p>
+                </div>
               </article>
             </div>
           </div>
         </section>
 
-        <section className="profit-section section-pad" id="bonus-financeiro">
+        <section className="pricing-section section-pad" id="planos">
           <div className="container">
-            <div className="bonus-badge reveal">Bônus incluso</div>
-            <SectionHeading
-              eyebrow="Gestão financeira na prática"
-              title="Você pode vender mais e também lucrar melhor com o que já vende."
-              description="Como bônus da mentoria, você também aprende a olhar os números que mostram se o movimento do negócio está virando dinheiro de verdade."
-              light
-            />
-            <div className="profit-grid">
-              {[
-                {
-                  icon: Calculator,
-                  title: 'Precificar com margem',
-                  text: 'Entenda custo, percepção de valor e preço justo para não vender muito e sobrar pouco.',
-                },
-                {
-                  icon: WalletCards,
-                  title: 'Aumentar ticket médio',
-                  text: 'Crie combos, complementos e ofertas que elevam o valor de cada pedido.',
-                },
-                {
-                  icon: PackageCheck,
-                  title: 'Focar no mix certo',
-                  text: 'Descubra o que atrai, o que lucra e o que só ocupa operação sem retorno.',
-                },
-                {
-                  icon: ReceiptText,
-                  title: 'Gerar recorrência',
-                  text: 'Faça o cliente voltar mais vezes e acompanhe indicadores simples de resultado.',
-                },
-              ].map((item) => {
-                const Icon = item.icon
-                return (
-                  <article className="profit-card reveal" key={item.title}>
-                    <span className="profit-icon"><Icon size={22} /></span>
-                    <h3>{item.title}</h3>
-                    <p>{item.text}</p>
-                  </article>
-                )
-              })}
-            </div>
-            <div className="profit-bottom reveal">
-              <TrendingUp size={22} />
-              <p>
-                <strong>O segredo não é só faturar mais.</strong>
-                {' '}É fazer cada venda, cada post e cada lançamento render mais.
-              </p>
+            <div className="pricing-shell reveal">
+              <div className="pricing-shell__media">
+                <img
+                  src="/images/hero-gallery/celeste-fundadora.jpg"
+                  alt="Celeste Lacerda, mentora da BrioFood"
+                  loading="lazy"
+                />
+                <div className="pricing-shell__caption">
+                  <strong>Celeste Lacerda</strong>
+                  <span>Mentora BrioFood · Tazzina</span>
+                </div>
+              </div>
+
+              <div className="pricing-copy">
+                <span className="pill pill--cream">Próxima turma · vagas limitadas</span>
+                <h2>Entre agora e saia do improviso de uma vez.</h2>
+                <p>
+                  Mentoria com Celeste Lacerda, ferramentas digitais e suporte para
+                  transformar seu negócio de alimentação em uma marca local desejada.
+                </p>
+                <div className="pricing-list">
+                  {[
+                    '6 reuniões ao vivo',
+                    'Grupo de acompanhamento por 1 ano',
+                    'Site e cardápio digital delivery',
+                    'Guia completo de IA para redes',
+                    'Guia de RP e guia financeiro',
+                    'Google Meu Negócio Pro incluso',
+                  ].map((item) => (
+                    <span key={item}><Check size={15} strokeWidth={3} />{item}</span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="price-card">
+                <span className="price-label">Investimento da mentoria</span>
+                <p className="price-coming">
+                  <span className="price-installments">Em até 12x de</span>
+                  <strong>R$ 100</strong>
+                </p>
+                <p className="price-cash">ou <strong>R$ 997</strong> à vista</p>
+                <p className="price-note">
+                  Inclui acesso anual ao grupo de acompanhamento: você fica no grupo por 1 ano.
+                </p>
+                <CtaLink variant="light">Quero entrar para a próxima turma</CtaLink>
+                <small><CheckCircle2 size={14} />Vagas limitadas para manter qualidade no acompanhamento.</small>
+              </div>
             </div>
           </div>
         </section>
@@ -707,53 +796,14 @@ function App() {
           </div>
         </section>
 
-        <section className="pricing-section section-pad" id="planos">
-          <div className="container">
-            <div className="pricing-shell reveal">
-              <div className="pricing-copy">
-                <span className="pill pill--cream">Próxima turma · vagas limitadas</span>
-                <h2>Entre agora e saia do improviso de uma vez.</h2>
-                <p>
-                  Mentoria com Celeste Lacerda, ferramentas digitais e suporte para
-                  transformar seu negócio de alimentação em uma marca local desejada.
-                </p>
-                <div className="pricing-list">
-                  {[
-                    '6 calls coletivas ao vivo',
-                    'Tarefas + suporte da equipe',
-                    'Acesso anual ao grupo de acompanhamento',
-                    'Site e cardápio digital delivery',
-                    'Base Épica para redes sociais',
-                    'Google Meu Negócio Pro incluso',
-                  ].map((item) => (
-                    <span key={item}><Check size={15} strokeWidth={3} />{item}</span>
-                  ))}
-                </div>
-              </div>
-              <div className="price-card">
-                <span className="price-label">Investimento da mentoria</span>
-                <p className="price-coming">
-                  <span className="price-installments">4x de</span>
-                  <strong>R$ 255</strong>
-                </p>
-                <p className="price-cash">ou <strong>R$ 998</strong> à vista</p>
-                <p className="price-note">
-                  Inclui acesso anual ao grupo de acompanhamento: você fica no grupo por 1 ano.
-                </p>
-                <CtaLink variant="light">Quero entrar para a próxima turma</CtaLink>
-                <small><CheckCircle2 size={14} />Vagas limitadas para manter qualidade no acompanhamento.</small>
-              </div>
-            </div>
-          </div>
-        </section>
-
         <section className="journey-section section-pad" id="jornada">
           <div className="container">
             <SectionHeading
               eyebrow="Sua jornada em 6 calls"
-              title="Toda semana, uma ação concreta para o seu negócio."
+              title="Seis reuniões, seis ações concretas para o seu negócio."
               description="Não é para assistir e esquecer. É para diagnosticar, criar, publicar, medir e crescer."
               light
+              center
             />
             <div className="journey-list">
               {calls.map((call) => (
@@ -806,7 +856,7 @@ function App() {
                 'Tarefas práticas em cada etapa',
                 'Grupo de acompanhamento por 1 ano',
                 'Suporte da equipe',
-                'Site, cardápio e Base Épica',
+                'Site, cardápio e guia de IA',
                 'Google Meu Negócio Pro',
               ].map((item, index) => (
                 <div key={item}>
@@ -819,63 +869,81 @@ function App() {
           </div>
         </section>
 
-        <section className="final-cta final-cta--expanded" id="inscricao">
-          <div className="container final-cta-panel reveal">
-            <div className="final-cta-panel__copy">
-              <span className="eyebrow eyebrow--light">Próximo passo</span>
-              <h2>Seu negócio pode continuar improvisando… ou pode virar uma marca desejada.</h2>
-              <p>
-                Mentoria prática, ferramentas digitais e suporte da equipe para você
-                sair do improviso e construir presença, desejo e venda no mercado local.
-              </p>
-              <ul className="final-cta-panel__list">
-                {[
-                  '6 calls ao vivo com direcionamento prático',
-                  'Ferramentas digitais inclusas na oferta',
-                  'Suporte da equipe durante a jornada',
-                ].map((item) => (
-                  <li key={item}><Check size={16} strokeWidth={3} />{item}</li>
-                ))}
-              </ul>
-            </div>
-            <div className="final-cta-panel__action">
-              <CtaLink variant="light">Quero fazer parte da BrioFood</CtaLink>
-              <small>O link de inscrição será liberado em breve.</small>
-              <a className="final-cta-panel__mail" href={`mailto:${siteConfig.supportEmail}`}>
-                Falar com a equipe: {siteConfig.supportEmail}
-              </a>
-            </div>
-          </div>
-        </section>
       </main>
 
       <footer className="site-footer">
         <div className="container">
+          <div className="footer-cta reveal">
+            <div className="footer-cta__copy">
+              <span className="eyebrow">BrioFood</span>
+              <h2>
+                Pronto para tirar seu negócio do improviso?
+              </h2>
+              <p>
+                Mentoria prática para negócios locais de alimentação venderem mais
+                e construírem uma marca desejada.
+              </p>
+            </div>
+            <div className="footer-cta__action">
+              <CtaLink>Quero garantir minha vaga</CtaLink>
+              {siteConfig.supportEmail ? (
+                <a className="footer-cta__mail" href={`mailto:${siteConfig.supportEmail}`}>
+                  {siteConfig.supportEmail}
+                </a>
+              ) : null}
+            </div>
+          </div>
+
           <div className="footer-main">
             <div className="footer-brand">
               <img src="/briofood-logo.svg" alt="BrioFood" />
               <p>
-                Mentoria prática para negócios locais de alimentação que querem
-                vender mais, lucrar melhor e se tornar marcas desejadas.
+                Método, conteúdo e ferramentas para donos de restaurantes,
+                cafeterias e negócios locais de alimentação.
               </p>
             </div>
             <div className="footer-links">
-              <strong>Institucional</strong>
-              <a href="#">Termos de uso</a>
-              <a href="#">Política de privacidade</a>
-              <a href="#">Política de reembolso</a>
+              <strong>Navegação</strong>
+              <a href="#mentoria">O que está incluso</a>
+              <a href="#planos">Investimento</a>
+              <a href="#jornada">Jornada</a>
+              <a href="#celeste">Sobre a Celeste</a>
+            </div>
+            <div className="footer-links">
+              <strong>Contato</strong>
+              {siteConfig.supportEmail ? (
+                <a href={`mailto:${siteConfig.supportEmail}`}>{siteConfig.supportEmail}</a>
+              ) : null}
+              <a href={siteConfig.linkedinUrl} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href={siteConfig.instagramUrl}>Instagram</a>
             </div>
             <div className="footer-social">
-              <strong>Acompanhe</strong>
+              <strong>Redes</strong>
               <div>
                 <a href={siteConfig.instagramUrl} aria-label="Instagram da BrioFood"><Camera size={19} /></a>
-                <a href={siteConfig.linkedinUrl} aria-label="LinkedIn da BrioFood"><BriefcaseBusiness size={19} /></a>
+                <a href={siteConfig.linkedinUrl} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn da BrioFood"><BriefcaseBusiness size={19} /></a>
               </div>
             </div>
           </div>
+          <div className="footer-partners">
+            <p>Uma parceria entre</p>
+            <div className="footer-partners__logos">
+              <span className="footer-partners__tazzina">Tazzina</span>
+              <span className="footer-partners__and" aria-hidden="true">&</span>
+              <a
+                className="footer-partners__gobime"
+                href="https://gobime.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="/partners/gobime-wordmark.png" alt="Gobime" />
+              </a>
+            </div>
+          </div>
+
           <div className="footer-bottom">
             <span>© {new Date().getFullYear()} BrioFood. Todos os direitos reservados.</span>
-            <span>Produto • Conteúdo • Lucro • Marca</span>
+            <span>Produto · Conteúdo · Lucro · Marca</span>
           </div>
         </div>
       </footer>

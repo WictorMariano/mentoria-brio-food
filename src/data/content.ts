@@ -5,10 +5,10 @@ export const siteConfig = {
   description:
     'Mentoria prática para donos de restaurantes, cafeterias e negócios locais de alimentação venderem mais com conteúdo, marca, presença digital e ferramentas.',
   ogImage: '/images/gastronomia-briofood.png',
-  checkoutUrl: '#inscricao',
+  checkoutUrl: '#planos',
   linkedinUrl: 'https://www.linkedin.com/in/celeste-lacerda-b640a719a/',
   instagramUrl: '#',
-  supportEmail: 'contato@briofood.com.br',
+  supportEmail: '',
   locale: 'pt_BR',
 }
 
@@ -54,6 +54,7 @@ export const deliverables: Array<{
   imageAlt?: string
   logo?: string
   logoAlt?: string
+  kicker?: string
   images?: Array<{ src: string; alt: string }>
   badge?: string
   featured?: boolean
@@ -71,7 +72,7 @@ export const deliverables: Array<{
     number: '01',
     icon: 'shoppingBag',
     title: 'Site Cardápio Digital Delivery',
-    titleAccent: 'Sem depender de Aplicativos de terceiro.',
+    titleAccent: 'Sem depender de aplicativos de\u00A0terceiro.',
     description:
       'Seu próprio canal de pedidos: site + cardápio digital delivery para vender pelo Instagram, WhatsApp e Google, com mais margem e sem ficar refém de aplicativos de terceiros.',
     items: ['Site do seu negócio', 'Cardápio digital delivery', 'Pedidos pelo seu canal'],
@@ -102,38 +103,50 @@ export const deliverables: Array<{
   {
     number: '02',
     icon: 'sparkles',
-    title: 'Base Épica',
-    titleAccent: 'Sistema exclusivo de geração de mídia.',
+    title: 'Guia completo de IA',
+    titleAccent: 'para o negócio alimentício.',
     description:
-      'Um sistema que conhece o seu negócio e facilita carrosséis automáticos, artes profissionais sem cara de IA, aprimoramento de imagem e vídeos para alavancar suas redes.',
+      'Módulo e aulas exclusivas para você usar inteligência artificial no dia a dia: melhorar fotos de produto, criar e editar vídeos, legendagem automática e acelerar as redes com prompts e artes prontas.',
     items: [
-      'Carrosséis automáticos',
-      'Aprimoramento de imagem',
-      'Vídeos',
-      'Biblioteca',
+      'Melhora de imagens',
+      'Criação e edição de vídeos',
+      'Legendagem',
+      'Biblioteca de prompts e artes',
     ],
     variant: 'features',
-    logo: '/images/base-epica/logotipo-base-epica.jpg',
-    logoAlt: 'Logotipo Base Épica',
-    image: '/images/base-epica/dashboard-hero.png',
-    imageAlt: 'Interface da Base Épica: sistema de geração de mídia para redes sociais',
+    kicker: 'Conteúdo exclusivo',
+    images: [
+      { src: '/images/base-epica/biblioteca/ref-01.jpg', alt: 'Arte de referência 1' },
+      { src: '/images/base-epica/biblioteca/ref-02.jpg', alt: 'Arte de referência 2' },
+      { src: '/images/base-epica/biblioteca/ref-03.jpg', alt: 'Arte de referência 3' },
+      { src: '/images/base-epica/biblioteca/ref-04.jpg', alt: 'Arte de referência 4' },
+      { src: '/images/base-epica/biblioteca/ref-05.jpg', alt: 'Arte de referência 5' },
+      { src: '/images/base-epica/biblioteca/ref-06.jpg', alt: 'Arte de referência 6' },
+      { src: '/images/base-epica/biblioteca/ref-07.jpg', alt: 'Arte de referência 7' },
+      { src: '/images/base-epica/biblioteca/ref-08.jpg', alt: 'Arte de referência 8' },
+      { src: '/images/base-epica/biblioteca/ref-09.jpg', alt: 'Arte de referência 9' },
+      { src: '/images/base-epica/biblioteca/ref-10.jpg', alt: 'Arte de referência 10' },
+      { src: '/images/base-epica/biblioteca/ref-11.jpg', alt: 'Arte de referência 11' },
+      { src: '/images/base-epica/biblioteca/ref-12.jpg', alt: 'Arte de referência 12' },
+      { src: '/images/base-epica/biblioteca/ref-13.jpg', alt: 'Arte de referência 13' },
+    ],
     featureItems: [
       {
         id: 'carrosseis',
-        title: 'Carrosséis automáticos',
-        description: 'Escolha o template e a Base Épica monta a sequência pronta para publicar.',
+        title: 'Artes e carrosséis com IA',
+        description: 'Aprenda a montar sequências e peças para publicar com cara profissional, alinhadas ao seu negócio.',
         demoType: 'carrosseis',
         images: [
           {
             src: '/images/base-epica/template-carrossel.png',
-            alt: 'Template de carrossel promocional para açaíteria',
+            alt: 'Exemplo de carrossel promocional para açaíteria',
           },
         ],
       },
       {
         id: 'aprimoramento',
         title: 'Aprimoramento de imagem',
-        description: 'Eleve fotos de produto gastronômico com resultado profissional, sem visual genérico de IA.',
+        description: 'Melhore fotos de produto gastronômico com resultado profissional, sem visual genérico de IA.',
         demoType: 'aprimoramento',
         images: [
           {
@@ -149,7 +162,7 @@ export const deliverables: Array<{
       {
         id: 'videos',
         title: 'Vídeos para o seu negócio',
-        description: 'Gere vídeos curtos alinhados à sua marca para Reels, Stories e anúncios.',
+        description: 'Crie, edite de forma automática e legende vídeos curtos para Reels, Stories e anúncios.',
         demoType: 'videos',
         images: [
           {
@@ -160,8 +173,8 @@ export const deliverables: Array<{
       },
       {
         id: 'biblioteca',
-        title: 'Biblioteca',
-        description: 'Referências prontas para inspirar e acelerar a criação de conteúdo.',
+        title: 'Biblioteca de prompts e artes',
+        description: 'Você recebe biblioteca de prompts e artes prontas para inspirar e acelerar a criação de conteúdo.',
         demoType: 'biblioteca',
         images: [
           { src: '/images/base-epica/biblioteca/ref-01.jpg', alt: 'Referência de arte 1' },
