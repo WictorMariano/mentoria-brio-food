@@ -1,7 +1,7 @@
 import { useEffect, type ComponentType, type ReactNode } from 'react'
 import {
   ArrowRight, BarChart3, Bike, Bot, BriefcaseBusiness, Calculator, Camera, Clapperboard,
-  Check, CheckCircle2, CircleX, Compass, Heart, ImagePlus, Leaf, Lightbulb, Link2, MapPin,
+  Check, CheckCircle2, CircleX, Compass, Heart, ImagePlus, Leaf, Lightbulb, Link2, Lock, MapPin,
   MessageCircle, QrCode, Repeat2, Search, Share2, ShoppingBag, Smartphone,
   Sparkles, Star, Store, Target, TrendingUp, Users, Video, Wrench, X, type LucideProps,
 } from 'lucide-react'
@@ -645,8 +645,8 @@ function App() {
               <article className="audience-card audience-card--yes reveal">
                 <div className="audience-card__media">
                   <img
-                    src="/images/hero-gallery/reconhecimento.jpg"
-                    alt="Negócio local de alimentação com marca forte"
+                    src="/images/audience/audience-sim-marca.jpg"
+                    alt="Empreendedora construindo marca forte no negócio de alimentação"
                     loading="lazy"
                   />
                 </div>
@@ -675,8 +675,8 @@ function App() {
               <article className="audience-card audience-card--no reveal">
                 <div className="audience-card__media">
                   <img
-                    src="/images/hero-gallery/produto-vencedor.jpg"
-                    alt="Produto gastronômico em destaque"
+                    src="/images/audience/audience-nao-passivo.jpg"
+                    alt="Negócio parado sem ação, esperando resultado sem executar"
                     loading="lazy"
                   />
                 </div>
@@ -704,53 +704,58 @@ function App() {
         </section>
 
         <section className="pricing-section section-pad" id="planos">
+          <div className="pricing-section__ribbons" aria-hidden="true">
+            <span>BRIOFOOD · MENTORIA · MARCA · VENDAS · BRIOFOOD · MENTORIA</span>
+            <span>PRODUTO · CONTEÚDO · LUCRO · MARCA · PRODUTO · CONTEÚDO</span>
+          </div>
           <div className="container">
-            <div className="pricing-shell reveal">
-              <div className="pricing-shell__media">
-                <img
-                  src="/images/hero-gallery/celeste-fundadora.jpg"
-                  alt="Celeste Lacerda, mentora da BrioFood"
-                  loading="lazy"
-                />
-                <div className="pricing-shell__caption">
-                  <strong>Celeste Lacerda</strong>
-                  <span>Mentora BrioFood · Tazzina</span>
-                </div>
+            <div className="pricing-offer reveal">
+              <div className="pricing-offer__seal" aria-hidden="true">
+                <Leaf size={22} strokeWidth={2.2} />
               </div>
 
-              <div className="pricing-copy">
-                <span className="pill pill--cream">Próxima turma · vagas limitadas</span>
-                <h2>Entre agora e saia do improviso de uma vez.</h2>
-                <p>
-                  Mentoria com Celeste Lacerda, ferramentas digitais e suporte para
-                  transformar seu negócio de alimentação em uma marca local desejada.
-                </p>
-                <div className="pricing-list">
+              <div className="pricing-offer__left">
+                <span className="pricing-offer__label">// INVESTIMENTO</span>
+                <h2>Garanta sua vaga</h2>
+                <ul className="pricing-offer__list">
                   {[
                     '6 reuniões ao vivo',
-                    'Grupo de acompanhamento por 1 ano',
                     'Site e cardápio digital delivery',
                     'Guia completo de IA para redes',
                     'Guia de RP e guia financeiro',
-                    'Google Meu Negócio Pro incluso',
+                    'Google Meu Negócio otimizado',
                   ].map((item) => (
-                    <span key={item}><Check size={15} strokeWidth={3} />{item}</span>
+                    <li key={item}>
+                      <span><Check size={14} strokeWidth={3} /></span>
+                      {item}
+                    </li>
                   ))}
-                </div>
+                </ul>
               </div>
 
-              <div className="price-card">
-                <span className="price-label">Investimento da mentoria</span>
-                <p className="price-coming">
-                  <span className="price-installments">Em até 12x de</span>
-                  <strong>R$ 100</strong>
+              <div className="pricing-offer__right">
+                <div className="pricing-offer__brand">
+                  <img src="/briofood-logo.svg" alt="" />
+                  <strong>BrioFood</strong>
+                </div>
+
+                <div className="pricing-offer__price">
+                  <span className="pricing-offer__times">Em até 12x de</span>
+                  <p>
+                    <span className="pricing-offer__currency">R$</span>
+                    <strong>100</strong>
+                    <span className="pricing-offer__cents">,00</span>
+                  </p>
+                </div>
+
+                <p className="pricing-offer__cash">Ou R$ 997,00 à vista</p>
+
+                <CtaLink className="pricing-offer__cta">Quero garantir minha vaga</CtaLink>
+
+                <p className="pricing-offer__urgency">
+                  <Lock size={14} strokeWidth={2.4} />
+                  Vagas limitadas para a próxima turma
                 </p>
-                <p className="price-cash">ou <strong>R$ 997</strong> à vista</p>
-                <p className="price-note">
-                  Inclui acesso anual ao grupo de acompanhamento: você fica no grupo por 1 ano.
-                </p>
-                <CtaLink variant="light">Quero entrar para a próxima turma</CtaLink>
-                <small><CheckCircle2 size={14} />Vagas limitadas para manter qualidade no acompanhamento.</small>
               </div>
             </div>
           </div>
@@ -936,7 +941,7 @@ function App() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <img src="/partners/gobime-wordmark.png" alt="Gobime" />
+                Gobime
               </a>
             </div>
           </div>
