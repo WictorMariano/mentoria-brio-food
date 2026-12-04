@@ -266,13 +266,14 @@
 
 .hero-brand {
   width: fit-content;
-  margin-bottom: 28px;
+  margin-bottom: 22px;
   display: block;
 }
 
 .hero-brand img {
-  width: 188px;
+  width: clamp(168px, 22vw, 220px);
   height: auto;
+  display: block;
 }
 
 .hero-kicker {

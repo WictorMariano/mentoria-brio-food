@@ -97,7 +97,7 @@ function App() {
           <div className="hero-shell">
             <div className="hero-copy">
               <a href="#inicio" className="hero-brand" aria-label="BrioFood: início">
-                <img src="/briofood-logo.svg" alt="BrioFood" />
+                <img src="/briofood-logo-simples.png" alt="BrioFood" />
               </a>
               <p className="hero-kicker">Mentoria Para Negócios Locais Alimentícios</p>
               <h1>
@@ -840,36 +840,6 @@ function App() {
                 <MessageCircle size={22} />
                 <p><strong>Suporte da equipe</strong>Ajuda para executar as tarefas entre as calls.</p>
               </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="action-section section-pad">
-          <div className="container action-grid">
-            <div className="action-copy reveal">
-              <span className="eyebrow">Oferta imperdível</span>
-              <h2>Você não compra só informação. Compra direção para executar.</h2>
-              <p>
-                Cada call vem com tarefa. Cada tarefa aproxima sua marca de mais desejo,
-                mais movimento e mais lucro. É isso que torna a BrioFood diferente.
-              </p>
-              <CtaLink>Quero garantir minha vaga agora</CtaLink>
-            </div>
-            <div className="action-checklist reveal">
-              {[
-                '6 calls coletivas ao vivo',
-                'Tarefas práticas em cada etapa',
-                'Grupo de acompanhamento por 1 ano',
-                'Suporte da equipe',
-                'Site, cardápio e guia de IA',
-                'Google Meu Negócio Pro',
-              ].map((item, index) => (
-                <div key={item}>
-                  <span>{String(index + 1).padStart(2, '0')}</span>
-                  <p>{item}</p>
-                  <Check size={18} />
-                </div>
-              ))}
             </div>
           </div>
         </section>
