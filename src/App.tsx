@@ -106,7 +106,7 @@ function App() {
                 <em>marca local forte</em> e <strong>lucre mais</strong>.
               </h1>
               <p className="hero-lead">
-                Comece pela comunidade a partir de R$&nbsp;35,90/mês ou entre na mentoria
+                Comece pela comunidade a partir de R$&nbsp;35/mês ou entre na mentoria
                 ao vivo, com consultoria dedicada ao seu negócio em um grupo seleto de
                 empreendedores. Um só método, no ritmo que você escolher.
               </p>
@@ -736,7 +736,7 @@ function App() {
                   <p>
                     <span className="plan-card__currency">R$</span>
                     <strong>35</strong>
-                    <span className="plan-card__cents">,90</span>
+                    <span className="plan-card__cents">,00</span>
                     <span className="plan-card__period">/mês</span>
                   </p>
                 </div>
@@ -758,19 +758,20 @@ function App() {
                   ))}
                 </ul>
 
-                <CtaLink variant="secondary" className="plan-card__cta">
+                <CtaLink variant="secondary" className="plan-card__cta" href={siteConfig.communityCheckoutUrl}>
                   Quero entrar na comunidade
                 </CtaLink>
               </article>
 
               <article className="plan-card plan-card--mentoria reveal">
-                <div className="plan-card__badge">Mais personalizado</div>
+                <div className="plan-card__badge">Apenas 12 vagas</div>
                 <div className="plan-card__top">
                   <span className="plan-card__eyebrow">Aceleração ao vivo</span>
                   <h3>Mentoria ao vivo</h3>
                   <p>
-                    Programa de 3 meses com hotseat, tira-dúvidas ao vivo e estratégias
-                    traçadas conforme o seu negócio. Depois, você segue na comunidade.
+                    Programa de 3 meses com lives semanais ou quinzenais, conforme a
+                    disponibilidade da turma. Hotseat, tira-dúvidas e estratégias traçadas
+                    para o seu negócio. Depois, você segue na comunidade.
                   </p>
                 </div>
 
@@ -778,15 +779,16 @@ function App() {
                   <span className="plan-card__from">Em até 12x de</span>
                   <p>
                     <span className="plan-card__currency">R$</span>
-                    <strong>100</strong>
-                    <span className="plan-card__cents">,00</span>
+                    <strong>103</strong>
+                    <span className="plan-card__cents">,11</span>
                   </p>
                   <small>ou R$ 997,00 à vista</small>
                 </div>
 
                 <ul className="plan-card__list">
                   {[
-                    'Programa de 3 meses com lives e calls de hotseat',
+                    'Programa de 3 meses com lives semanais ou quinzenais',
+                    'Calls de hotseat com a turma',
                     'Tira-dúvidas e estratégias personalizadas no seu negócio',
                     'Planilhas, apostilas e materiais práticos',
                     '3 meses grátis na ferramenta OrdemFlux',
@@ -800,13 +802,13 @@ function App() {
                   ))}
                 </ul>
 
-                <CtaLink className="plan-card__cta plan-card__cta--primary">
+                <CtaLink className="plan-card__cta plan-card__cta--primary" href={siteConfig.mentorshipCheckoutUrl}>
                   Quero a mentoria ao vivo
                 </CtaLink>
 
                 <p className="plan-card__note">
                   <Lock size={14} strokeWidth={2.4} />
-                  Vagas limitadas para manter qualidade no hotseat
+                  Apenas 12 vagas para manter qualidade no hotseat
                 </p>
               </article>
             </div>
@@ -887,7 +889,7 @@ function App() {
             <div className="support-strip reveal">
               <div>
                 <Users size={22} />
-                <p><strong>Comunidade BrioFood</strong>Aulas gravadas, conteúdo exclusivo e troca com outros empreendedores a partir de R$ 35,90/mês.</p>
+                <p><strong>Comunidade BrioFood</strong>Aulas gravadas, conteúdo exclusivo e troca com outros empreendedores a partir de R$ 35/mês.</p>
               </div>
               <div>
                 <MessageCircle size={22} />
@@ -908,7 +910,7 @@ function App() {
                 Pronto para tirar seu negócio do improviso?
               </h2>
               <p>
-                Comece pela comunidade a partir de R$&nbsp;35,90/mês ou avance na mentoria
+                Comece pela comunidade a partir de R$&nbsp;35/mês ou avance na mentoria
                 ao vivo. Método prático para vender mais e construir uma marca desejada.
               </p>
             </div>

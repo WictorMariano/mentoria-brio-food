@@ -3,9 +3,11 @@ export const siteConfig = {
   siteName: 'BrioFood',
   title: 'BrioFood | Comunidade e mentoria para negócios locais alimentícios',
   description:
-    'Entre na Comunidade BrioFood por R$ 35,90/mês ou na mentoria ao vivo. Conteúdo prático, marca, vendas e suporte para negócios locais alimentícios.',
+    'Entre na Comunidade BrioFood por R$ 35/mês ou na mentoria ao vivo. Conteúdo prático, marca, vendas e suporte para negócios locais alimentícios.',
   ogImage: '/images/gastronomia-briofood.png',
   checkoutUrl: '#planos',
+  communityCheckoutUrl: 'https://pay.kiwify.com.br/eTXsgN6',
+  mentorshipCheckoutUrl: 'https://pay.kiwify.com.br/PncZyOe',
   linkedinUrl: 'https://www.linkedin.com/in/celeste-lacerda-b640a719a/',
   instagramUrl: '#',
   supportEmail: '',
