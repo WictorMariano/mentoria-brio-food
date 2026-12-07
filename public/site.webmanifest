@@ -1,7 +1,7 @@
 {
   "name": "Mentoria BrioFood",
   "short_name": "BrioFood",
-  "description": "Mentoria para negócios locais de alimentação se tornarem marcas desejadas.",
+  "description": "Mentoria para negócios locais alimentícios se tornarem marcas desejadas.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fbfaf6",

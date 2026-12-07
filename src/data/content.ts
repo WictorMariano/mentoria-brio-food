@@ -1,9 +1,9 @@
 export const siteConfig = {
   siteUrl: 'https://briovendas.vercel.app',
-  siteName: 'Mentoria BrioFood',
-  title: 'Mentoria BrioFood | Marcas locais que despertam desejo',
+  siteName: 'BrioFood',
+  title: 'BrioFood | Comunidade e mentoria para negócios locais alimentícios',
   description:
-    'Mentoria prática para donos de restaurantes, cafeterias e negócios locais de alimentação venderem mais com conteúdo, marca, presença digital e ferramentas.',
+    'Entre na Comunidade BrioFood por R$ 35,90/mês ou na mentoria ao vivo. Conteúdo prático, marca, vendas e suporte para negócios locais alimentícios.',
   ogImage: '/images/gastronomia-briofood.png',
   checkoutUrl: '#planos',
   linkedinUrl: 'https://www.linkedin.com/in/celeste-lacerda-b640a719a/',
@@ -81,9 +81,9 @@ export const deliverables: Array<{
       name: 'OrdemFlux',
       logo: '/images/partners/ordemflux.png',
       logoAlt: 'Logo OrdemFlux',
-      headline: '3 meses grátis incluso',
+      headline: '3 meses grátis na mentoria',
       text:
-        'Os mentorados terão acesso à ferramenta OrdemFlux por 3 meses grátis. Depois, podem assinar o plano ou adquirir a ferramenta para sempre com uma compra única.',
+        'Na mentoria ao vivo, você ganha 3 meses grátis do OrdemFlux. Depois, pode assinar o plano ou adquirir a ferramenta para sempre com uma compra única.',
     },
     images: [
       {
@@ -239,7 +239,7 @@ export const benefits: Array<{
   {
     icon: 'compass',
     title: 'Clareza do próximo passo',
-    description: 'Saiba o que priorizar agora para crescer sem se perder em mil ideias soltas.',
+    description: 'Saiba o que priorizar agora, seja pelas aulas da comunidade ou pelo hotseat ao vivo.',
   },
   {
     icon: 'heart',
@@ -259,12 +259,12 @@ export const benefits: Array<{
   {
     icon: 'store',
     title: 'Canais próprios mais fortes',
-    description: 'Reduza a dependência de marketplace e fortaleça seu Instagram, WhatsApp e cardápio digital.',
+    description: 'Reduza a dependência de marketplace e fortaleça Instagram, WhatsApp e presença local.',
   },
   {
     icon: 'users',
-    title: 'Comunidade e indicação',
-    description: 'Transforme clientes em divulgadores e construa buzz real na sua cidade.',
+    title: 'Aprendizado com quem vive o jogo',
+    description: 'Veja experiências reais de outros negócios e aplique o que funciona na sua operação.',
   },
 ]
 
@@ -313,7 +313,7 @@ export const calls = [
     number: '06',
     title: 'Presença digital e plano de 90 dias',
     description:
-      'Feche a jornada com canais próprios, Google e um plano claro para continuar crescendo depois da mentoria.',
+      'Feche a jornada com canais próprios, Google e um plano claro para continuar crescendo com direção.',
     topics: ['Google Meu Negócio', 'Canal próprio', 'Métricas e plano'],
     task: 'Melhorar a presença digital e montar o plano dos próximos 90 dias.',
   },

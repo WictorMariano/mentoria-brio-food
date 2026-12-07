@@ -50,14 +50,15 @@ function SectionHeading({
 }
 
 function CtaLink({
-  children, variant = 'primary', className = '',
+  children, variant = 'primary', className = '', href = siteConfig.checkoutUrl,
 }: {
   children: ReactNode
   variant?: 'primary' | 'secondary' | 'light'
   className?: string
+  href?: string
 }) {
   return (
-    <a className={`button button--${variant} ${className}`} href={siteConfig.checkoutUrl}>
+    <a className={`button button--${variant} ${className}`} href={href}>
       <span>{children}</span>
       <ArrowRight size={18} aria-hidden="true" />
     </a>
@@ -99,26 +100,28 @@ function App() {
               <a href="#inicio" className="hero-brand" aria-label="BrioFood: início">
                 <img src="/briofood-logo-simples.png" alt="BrioFood" />
               </a>
-              <p className="hero-kicker">Mentoria Para Negócios Locais Alimentícios</p>
+              <p className="hero-kicker">Comunidade e mentoria para negócios locais alimentícios</p>
               <h1>
                 Transforme seu <em>negócio alimentício</em> em uma{' '}
                 <em>marca local forte</em> e <strong>lucre mais</strong>.
               </h1>
               <p className="hero-lead">
-                Método e execução para atrair clientes, construir marca e vender mais.
+                Comece pela comunidade a partir de R$&nbsp;35,90/mês ou entre na mentoria
+                ao vivo, com consultoria dedicada ao seu negócio em um grupo seleto de
+                empreendedores. Um só método, no ritmo que você escolher.
               </p>
               <div className="hero-actions">
-                <CtaLink>Quero garantir minha vaga</CtaLink>
-                <a className="button button--secondary" href="#mentoria">
-                  <span>Saiba mais</span>
+                <CtaLink>Ver planos e entrar</CtaLink>
+                <a className="button button--secondary" href="#planos">
+                  <span>Comparar opções</span>
                   <ArrowRight size={18} aria-hidden="true" />
                 </a>
               </div>
               <div className="hero-badges">
-                <span className="pill pill--green"><span className="pulse" />Vagas limitadas</span>
-                <span className="pill">6 calls ao vivo</span>
-                <span className="pill">Ferramenta de delivery inclusa</span>
-                <span className="pill">Guia de IA incluso</span>
+                <span className="pill pill--green"><span className="pulse" />Comunidade acessível</span>
+                <span className="pill">Aulas gravadas</span>
+                <span className="pill">Mentoria ao vivo</span>
+                <span className="pill">Hotseat personalizado</span>
                 <span className="pill">Suporte da equipe</span>
               </div>
 
@@ -132,7 +135,7 @@ function App() {
             </div>
           </div>
 
-          <div className="business-marquee" aria-label="Negócios atendidos pela mentoria">
+          <div className="business-marquee" aria-label="Negócios atendidos pela BrioFood">
             <div className="marquee-track">
               {[...idealBusinesses, ...idealBusinesses].map((item, index) => (
                 <span key={`${item}-${index}`}><Leaf size={13} fill="currentColor" />{item}</span>
@@ -153,11 +156,11 @@ function App() {
                 <em>Precisa de direção.</em>
               </h2>
               <p>
-                A Mentoria BrioFood foi criada para donos de negócios locais de alimentação
-                que querem sair do achismo e construir uma marca desejada, com método,
-                conteúdo, gestão e execução.
-          </p>
-        </div>
+                A BrioFood foi criada para donos de negócios locais alimentícios que
+                querem sair do achismo e construir uma marca desejada, com método,
+                conteúdo e execução, no ritmo e no investimento certos para você.
+              </p>
+            </div>
 
             <div className="problem-cards reveal">
               <article className="problem-card problem-card--pain">
@@ -211,17 +214,18 @@ function App() {
               </article>
 
               <article className="problem-card problem-card--solution">
-                <span className="problem-card__label">Com a mentoria, você tem</span>
+                <span className="problem-card__label">Com a BrioFood, você tem</span>
                 <h3>Estratégia prática para transformar o seu negócio</h3>
                 <p className="problem-card__lead">
-                  Eu passei anos estudando e aplicando marketing na vida real.
+                  Eu passei anos estudando e aplicando marketing na vida real,
                   observando o que funciona nas grandes operações e validando cada
                   decisão no meu próprio negócio, a Tazzina. Foi assim que desenvolvi
-                  uma estratégia feita para negócios locais de alimentação.
+                  uma estratégia feita para negócios locais alimentícios.
                 </p>
                 <p className="problem-card__promise">
-                  Uma estratégia que pode ser aplicada em qualquer negócio local
-                  e gerar resultados de crescimento de <strong>3x a 10x</strong>.
+                  Você pode começar pela comunidade, com conteúdo gravado e preço acessível,
+                  ou acelerar na mentoria ao vivo. A mesma base que já gerou
+                  crescimento de <strong>3x a 10x</strong> em negócios locais.
                 </p>
                 <div className="problem-pillars">
                   {[
@@ -239,8 +243,8 @@ function App() {
                     )
                   })}
                 </div>
-                <CtaLink className="problem-card__cta">Quero aplicar essa estratégia</CtaLink>
-                <small className="problem-card__foot">Gastronomia local. Mais que comida, negócios reais.</small>
+                <CtaLink className="problem-card__cta">Quero escolher meu caminho</CtaLink>
+                <small className="problem-card__foot">Comunidade acessível ou mentoria ao vivo. Você decide.</small>
               </article>
             </div>
           </div>
@@ -252,16 +256,16 @@ function App() {
               <div className="method-live-badge" aria-hidden="true">
                 <span className="method-live-badge__pulse" />
                 <span className="method-live-badge__dot" />
-                Ao vivo · aprendizado em grupo
+                Comunidade · mentoria ao vivo
               </div>
               <span className="eyebrow">Meu método à sua disposição</span>
               <h2>
                 O <em>simples bem feito</em> ainda funciona.
-                Eu te mostro <strong>ao vivo</strong> como aplicar.
+                Agora você escolhe <strong>como</strong> aplicar.
               </h2>
               <p className="method-lead">
-                Seis reuniões ao vivo e acompanhamento em grupo para executar o método
-                no seu negócio sem complicar, com direção clara.
+                Na comunidade, você aprende com aulas gravadas e experiências reais.
+                Na mentoria, aprofunda ao vivo com hotseat e estratégia no seu negócio.
               </p>
 
               <div className="method-visual-pair" aria-hidden="true">
@@ -281,15 +285,15 @@ function App() {
                     </div>
                     <div className="method-live-stage__body">
                       <Video size={28} />
-                      <strong>6 reuniões ao vivo</strong>
-                      <small>Análise do negócio + tarefa prática</small>
+                      <strong>Hotseat ao vivo</strong>
+                      <small>Mentoria · estratégia no seu negócio</small>
                     </div>
                     <div className="method-live-stage__people">
                       <span />
                       <span />
                       <span />
                       <span />
-                      <em>+ turma ao vivo</em>
+                      <em>+ comunidade gravada</em>
                     </div>
                   </div>
                 </div>
@@ -329,24 +333,24 @@ function App() {
             <div className="method-points">
               {[
                 {
+                  icon: Users,
+                  title: 'Comunidade acessível',
+                  text: 'Assinatura mensal com aulas gravadas, sacadas práticas e conteúdo exclusivo no WhatsApp.',
+                },
+                {
                   icon: Video,
-                  title: '6 reuniões ao vivo',
-                  text: 'Encontros ao vivo para analisar o seu negócio ponto a ponto e aplicar o método juntos.',
+                  title: 'Mentoria ao vivo',
+                  text: 'Calls de hotseat para tira-dúvidas, troca de experiências e estratégias no seu negócio.',
                 },
                 {
                   icon: MessageCircle,
-                  title: 'Grupo fechado no WhatsApp',
-                  text: 'Comunidade seleta para tirar dúvidas, trocar experiências e manter o ritmo entre as reuniões.',
-                },
-                {
-                  icon: Camera,
-                  title: 'Guia de relações públicas',
-                  text: 'Como contratar influenciadores da forma certa: briefing, valores, entrega e resultado para a marca.',
+                  title: 'Aprendizado com a turma',
+                  text: 'Veja o que outros empreendedores estão aplicando e acelere com exemplos reais.',
                 },
                 {
                   icon: Calculator,
-                  title: 'Guia financeiro do negócio',
-                  text: 'Entenda as principais métricas do seu negócio e como planejar melhor a partir disso, com CMV, markup, DRE e ticket médio.',
+                  title: 'Materiais práticos',
+                  text: 'Apostilas, PDFs, planilhas e guias para executar sem ficar só na teoria.',
                 },
                 {
                   icon: Target,
@@ -355,8 +359,8 @@ function App() {
                 },
                 {
                   icon: Sparkles,
-                  title: 'Infraestrutura digital',
-                  text: 'Ferramentas e estrutura para destacar sua marca, vender melhor e crescer com consistência.',
+                  title: 'Ferramentas e suporte',
+                  text: 'Descontos em IA, bônus de ferramentas na mentoria e apoio da equipe para colocar em prática.',
                 },
               ].map((item) => {
                 const Icon = item.icon
@@ -376,9 +380,9 @@ function App() {
               <p className="method-highlight">
                 Vamos achar o que torna o seu negócio único e mostrar que
                 <strong> não existe concorrência</strong> quando você se posiciona
-                da maneira certa.
+                da maneira certa, começando pelo caminho que cabe no seu momento.
               </p>
-              <CtaLink>Quero me inscrever na mentoria</CtaLink>
+              <CtaLink>Ver comunidade e mentoria</CtaLink>
             </div>
           </div>
         </section>
@@ -388,7 +392,7 @@ function App() {
             <SectionHeading
               eyebrow="Resultados que importam"
               title="O que muda no seu negócio quando você entra na BrioFood"
-              description="Você para de tentar “fazer de tudo” e passa a executar o que realmente gera desejo, venda e lucro."
+              description="Na comunidade ou na mentoria, você para de tentar “fazer de tudo” e passa a executar o que gera desejo, venda e lucro."
               center
             />
             <div className="benefits-grid">
@@ -417,9 +421,9 @@ function App() {
         <section className="offer-section section-pad" id="mentoria">
           <div className="container">
             <SectionHeading
-              eyebrow="O que você vai levar"
-              title="Um pacote completo para colocar seu negócio à frente do que há de mais novo."
-              description="Além do site e cardápio delivery para vender pelo seu canal e ganhar mais notoriedade, a equipe tech ajuda seu negócio a ser encontrado no Google e a melhorar as redes sociais com um guia prático de IA. Confira."
+              eyebrow="O que você pode levar"
+              title="Ferramentas e conteúdo para colocar seu negócio à frente."
+              description="Na comunidade, você acessa o conteúdo e as melhores sacadas. Na mentoria ao vivo, soma hotseat personalizado, materiais avançados e bônus de ferramentas para executar com mais força."
               center
             />
             <div className="deliverables-stack">
@@ -638,7 +642,7 @@ function App() {
             <SectionHeading
               eyebrow="Para quem é"
               title="Feita para quem quer ser mais do que “só mais uma opção”."
-              description="Se você tem um negócio de alimentação e está disposto a executar, a BrioFood foi desenhada para você."
+              description="Se você tem um negócio alimentício e quer evoluir com método, dá para começar pela comunidade ou ir direto para a mentoria ao vivo."
               center
             />
             <div className="audience-grid">
@@ -646,7 +650,7 @@ function App() {
                 <div className="audience-card__media">
                   <img
                     src="/images/audience/audience-sim-marca.jpg"
-                    alt="Empreendedora construindo marca forte no negócio de alimentação"
+                    alt="Empreendedora construindo marca forte no negócio alimentício"
                     loading="lazy"
                   />
                 </div>
@@ -660,11 +664,11 @@ function App() {
                   </div>
                   <ul>
                     {[
-                      'Quer atrair mais clientes todos os dias',
+                      'Quer aprender com experiências reais de outros negócios',
+                      'Prefere começar acessível com aulas gravadas',
+                      'Ou quer hotseat ao vivo e estratégia personalizada',
                       'Quer conteúdo com intenção de venda',
-                      'Quer lançar produtos com estratégia',
-                      'Quer lucrar melhor, não só faturar mais',
-                      'Está disposto a aplicar as tarefas',
+                      'Está disposto a aplicar o que aprender',
                     ].map((item) => <li key={item}><Check size={16} />{item}</li>)}
                   </ul>
                   <div className="business-tags">
@@ -693,10 +697,10 @@ function App() {
                       'Não quer aplicar nada no negócio',
                       'Acha que postar qualquer coisa já basta',
                       'Quer só ferramenta, sem estratégia',
-                      'Não pretende participar das calls',
+                      'Espera milagre sem acompanhar o conteúdo',
                     ].map((item) => <li key={item}><X size={15} />{item}</li>)}
                   </ul>
-                  <p>A mentoria entrega o caminho. Quem executa transforma direção em resultado.</p>
+                  <p>A BrioFood entrega o caminho. Quem executa transforma direção em resultado.</p>
                 </div>
               </article>
             </div>
@@ -705,25 +709,47 @@ function App() {
 
         <section className="pricing-section section-pad" id="planos">
           <div className="pricing-section__ribbons" aria-hidden="true">
-            <span>BRIOFOOD · MENTORIA · MARCA · VENDAS · BRIOFOOD · MENTORIA</span>
+            <span>BRIOFOOD · COMUNIDADE · MENTORIA · MARCA · BRIOFOOD · COMUNIDADE</span>
             <span>PRODUTO · CONTEÚDO · LUCRO · MARCA · PRODUTO · CONTEÚDO</span>
           </div>
           <div className="container">
-            <div className="pricing-offer reveal">
-              <div className="pricing-offer__seal" aria-hidden="true">
-                <Leaf size={22} strokeWidth={2.2} />
-              </div>
+            <SectionHeading
+              eyebrow="Investimento"
+              title="Comece acessível ou vá de mentoria ao vivo."
+              description="Dois caminhos, o mesmo método. Escolha o formato que cabe no seu momento e no seu bolso."
+              center
+            />
 
-              <div className="pricing-offer__left">
-                <span className="pricing-offer__label">// INVESTIMENTO</span>
-                <h2>Garanta sua vaga</h2>
-                <ul className="pricing-offer__list">
+            <div className="pricing-plans">
+              <article className="plan-card plan-card--community reveal">
+                <div className="plan-card__top">
+                  <span className="plan-card__eyebrow">Entrada acessível</span>
+                  <h3>Comunidade BrioFood</h3>
+                  <p>
+                    Para quem quer aprender com aulas gravadas, conteúdo exclusivo e as melhores
+                    sacadas da consultoria, sem ticket alto para começar.
+                  </p>
+                </div>
+
+                <div className="plan-card__price">
+                  <span className="plan-card__from">Assinatura mensal</span>
+                  <p>
+                    <span className="plan-card__currency">R$</span>
+                    <strong>35</strong>
+                    <span className="plan-card__cents">,90</span>
+                    <span className="plan-card__period">/mês</span>
+                  </p>
+                </div>
+
+                <ul className="plan-card__list">
                   {[
-                    '6 reuniões ao vivo',
-                    'Site e cardápio digital delivery',
-                    'Guia completo de IA para redes',
-                    'Guia de RP e guia financeiro',
-                    'Google Meu Negócio otimizado',
+                    'Comunidade no WhatsApp com conteúdo exclusivo',
+                    'Aulas gravadas e dicas práticas da mentoria',
+                    'Aprenda com experiências de outros empreendedores',
+                    'Apostilas, PDFs e vídeos exclusivos',
+                    '50% de desconto na ferramenta OrdemFlux',
+                    'Aula completa de IA para negócios',
+                    'Tire dúvidas com o suporte pelos grupos de contato',
                   ].map((item) => (
                     <li key={item}>
                       <span><Check size={14} strokeWidth={3} /></span>
@@ -731,32 +757,58 @@ function App() {
                     </li>
                   ))}
                 </ul>
-              </div>
 
-              <div className="pricing-offer__right">
-                <div className="pricing-offer__brand">
-                  <img src="/briofood-logo.svg" alt="" />
-                  <strong>BrioFood</strong>
-                </div>
+                <CtaLink variant="secondary" className="plan-card__cta">
+                  Quero entrar na comunidade
+                </CtaLink>
+              </article>
 
-                <div className="pricing-offer__price">
-                  <span className="pricing-offer__times">Em até 12x de</span>
+              <article className="plan-card plan-card--mentoria reveal">
+                <div className="plan-card__badge">Mais personalizado</div>
+                <div className="plan-card__top">
+                  <span className="plan-card__eyebrow">Aceleração ao vivo</span>
+                  <h3>Mentoria ao vivo</h3>
                   <p>
-                    <span className="pricing-offer__currency">R$</span>
-                    <strong>100</strong>
-                    <span className="pricing-offer__cents">,00</span>
+                    Programa de 3 meses com hotseat, tira-dúvidas ao vivo e estratégias
+                    traçadas conforme o seu negócio. Depois, você segue na comunidade.
                   </p>
                 </div>
 
-                <p className="pricing-offer__cash">Ou R$ 997,00 à vista</p>
+                <div className="plan-card__price">
+                  <span className="plan-card__from">Em até 12x de</span>
+                  <p>
+                    <span className="plan-card__currency">R$</span>
+                    <strong>100</strong>
+                    <span className="plan-card__cents">,00</span>
+                  </p>
+                  <small>ou R$ 997,00 à vista</small>
+                </div>
 
-                <CtaLink className="pricing-offer__cta">Quero garantir minha vaga</CtaLink>
+                <ul className="plan-card__list">
+                  {[
+                    'Programa de 3 meses com lives e calls de hotseat',
+                    'Tira-dúvidas e estratégias personalizadas no seu negócio',
+                    'Planilhas, apostilas e materiais práticos',
+                    '3 meses grátis na ferramenta OrdemFlux',
+                    '1 ano de acesso à Comunidade BrioFood',
+                    'Todos os benefícios da Comunidade BrioFood inclusos',
+                  ].map((item) => (
+                    <li key={item}>
+                      <span><Check size={14} strokeWidth={3} /></span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
 
-                <p className="pricing-offer__urgency">
+                <CtaLink className="plan-card__cta plan-card__cta--primary">
+                  Quero a mentoria ao vivo
+                </CtaLink>
+
+                <p className="plan-card__note">
                   <Lock size={14} strokeWidth={2.4} />
-                  Vagas limitadas para a próxima turma
+                  Vagas limitadas para manter qualidade no hotseat
                 </p>
-              </div>
+              </article>
             </div>
           </div>
         </section>
@@ -786,16 +838,17 @@ function App() {
                 </a>
               </div>
               <p>
-                Na BrioFood, Celeste compartilha o que funciona de verdade: produto,
-                pesquisa, conteúdo, lançamentos, comunidade, influência local e crescimento.
+                Na comunidade e na mentoria, Celeste compartilha o que funciona de verdade:
+                produto, pesquisa, conteúdo, lançamentos, influência local e crescimento.
               </p>
               <p>
                 Não é teoria de quem nunca abriu um caixa. É método de quem entende
                 o desafio diário de vender, se destacar e construir uma marca desejada.
+                Agora com um caminho acessível e outro mais personalizado.
               </p>
               <blockquote>
-                “Você vai aprender com uma empreendedora que vive o desafio real
-                de transformar um bom produto em uma marca que as pessoas procuram.”
+                “Você pode começar gravado na comunidade ou aprofundar ao vivo na mentoria.
+                Nos dois casos, aprende com quem vive o desafio real de transformar produto em marca.”
               </blockquote>
             </div>
           </div>
@@ -804,9 +857,9 @@ function App() {
         <section className="journey-section section-pad" id="jornada">
           <div className="container">
             <SectionHeading
-              eyebrow="Sua jornada em 6 calls"
-              title="Seis reuniões, seis ações concretas para o seu negócio."
-              description="Não é para assistir e esquecer. É para diagnosticar, criar, publicar, medir e crescer."
+              eyebrow="Jornada da mentoria ao vivo"
+              title="Seis encontros, seis ações concretas para o seu negócio."
+              description="Esse é o caminho da mentoria: hotseat ao vivo para diagnosticar, criar, publicar, medir e crescer. Na comunidade, você acessa o conteúdo gravado no seu ritmo."
               light
               center
             />
@@ -834,11 +887,11 @@ function App() {
             <div className="support-strip reveal">
               <div>
                 <Users size={22} />
-                <p><strong>Grupo no WhatsApp por 1 ano</strong>Acesso anual para networking, dúvidas e troca de experiências.</p>
+                <p><strong>Comunidade BrioFood</strong>Aulas gravadas, conteúdo exclusivo e troca com outros empreendedores a partir de R$ 35,90/mês.</p>
               </div>
               <div>
                 <MessageCircle size={22} />
-                <p><strong>Suporte da equipe</strong>Ajuda para executar as tarefas entre as calls.</p>
+                <p><strong>Mentoria ao vivo</strong>Hotseat, tira-dúvidas e estratégias personalizadas no seu negócio, com suporte da equipe.</p>
               </div>
             </div>
           </div>
@@ -855,12 +908,12 @@ function App() {
                 Pronto para tirar seu negócio do improviso?
               </h2>
               <p>
-                Mentoria prática para negócios locais de alimentação venderem mais
-                e construírem uma marca desejada.
+                Comece pela comunidade a partir de R$&nbsp;35,90/mês ou avance na mentoria
+                ao vivo. Método prático para vender mais e construir uma marca desejada.
               </p>
             </div>
             <div className="footer-cta__action">
-              <CtaLink>Quero garantir minha vaga</CtaLink>
+              <CtaLink>Ver planos e entrar</CtaLink>
               {siteConfig.supportEmail ? (
                 <a className="footer-cta__mail" href={`mailto:${siteConfig.supportEmail}`}>
                   {siteConfig.supportEmail}
@@ -873,15 +926,15 @@ function App() {
             <div className="footer-brand">
               <img src="/briofood-logo.svg" alt="BrioFood" />
               <p>
-                Método, conteúdo e ferramentas para donos de restaurantes,
-                cafeterias e negócios locais de alimentação.
+                Comunidade e mentoria para donos de restaurantes, cafeterias
+                e negócios locais alimentícios.
               </p>
             </div>
             <div className="footer-links">
               <strong>Navegação</strong>
-              <a href="#mentoria">O que está incluso</a>
-              <a href="#planos">Investimento</a>
-              <a href="#jornada">Jornada</a>
+              <a href="#planos">Comunidade e mentoria</a>
+              <a href="#mentoria">O que você leva</a>
+              <a href="#jornada">Jornada ao vivo</a>
               <a href="#celeste">Sobre a Celeste</a>
             </div>
             <div className="footer-links">
@@ -924,7 +977,7 @@ function App() {
       </footer>
 
       <a className="mobile-sticky-cta" href={siteConfig.checkoutUrl}>
-        Garantir minha vaga <ArrowRight size={17} />
+        Ver planos e entrar <ArrowRight size={17} />
       </a>
     </div>
   )
